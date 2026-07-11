@@ -1,0 +1,18 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": {
+        "Federated": "arn:aws:iam::120456573303:oidc-provider/oidc.eks.ap-south-1.amazonaws.com/id/AF4F9B1F6B09E4CFF7D9D2DDB8D1B7D4"
+      },
+      "Action": "sts:AssumeRoleWithWebIdentity",
+      "Condition": {
+        "StringEquals": {
+          "oidc.eks.ap-south-1.amazonaws.com/id/AF4F9B1F6B09E4CFF7D9D2DDB8D1B7D4:sub": "system:serviceaccount:cm-client:platform-admin-sa",
+          "oidc.eks.ap-south-1.amazonaws.com/id/AF4F9B1F6B09E4CFF7D9D2DDB8D1B7D4:aud": "sts.amazonaws.com"
+        }
+      }
+    }
+  ]
+}
